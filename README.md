@@ -2,7 +2,7 @@
   <img src="./me_pc.png">
 </h1>
 
-<p align="center">i just make shit <a href="https://x.com/phicicle">(check out the artist)</a>
+<p align="center">i just make stuff <a href="https://x.com/phicicle">(check out the artist)</a>
 </p>
 <br>
 
